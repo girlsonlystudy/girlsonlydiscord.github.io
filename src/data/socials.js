@@ -5,7 +5,7 @@ export const SOCIALS = [
   },
   {
     label: "TikTok",
-    href: "https://www.tiktok.com/@girlsonlystudyspace",
+    href: "https://www.tiktok.com/@girlsonlystudy",
   },
   {
     label: "X (Twitter)",
