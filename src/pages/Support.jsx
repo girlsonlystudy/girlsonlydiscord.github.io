@@ -94,9 +94,9 @@ export default function Support() {
                 time sensitive:{" "}
                 <a
                   className="contactLink"
-                  href="mailto:girlsonlystudy@gmail.com"
+                  href="mailto:discordgirlsonly@gmail.com"
                 >
-                  girlsonlystudy@gmail.com
+                  discordgirlsonly@gmail.com
                 </a>
               </p>
 
