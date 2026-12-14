@@ -1,7 +1,7 @@
 import "../styles/sections/aboutus.css";
 const STATS = [
   { value: "3,500+", label: "Members Worldwide", color: "var(--brand-light-blue)" },
-  { value: "70+", label: "Countries Represented", color: "var(--brand-light-gold)" },
+  { value: "75+", label: "Countries Represented", color: "var(--brand-light-gold)" },
   { value: "24/7", label: "Study Channels Active", color: "var(--brand-light-green)" },
   { value: "Apr '24", label: "Founded", color: "var(--brand-light-red)" },
 ];
@@ -38,7 +38,7 @@ export default function AboutUs() {
           </p>
           <p className="aboutPara">
             Founded in April 2024, we've grown into a global community of over 3,500
-            members across more than 70 countries. Run entirely by a volunteer staff
+            members across more than 75 countries. Run entirely by a volunteer staff
             team, GOSS is free to join. Our mission is clear: to provide a disciplined,
             focused environment where girls can perform at their highest level.
           </p>
